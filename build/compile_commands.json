@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/michal/projects/cgi/the-room/build",
+  "command": "/usr/bin/g++  -I/home/michal/projects/cgi/the-room/include -g -o CMakeFiles/the_room.dir/src/main.cpp.o -c /home/michal/projects/cgi/the-room/src/main.cpp",
+  "file": "/home/michal/projects/cgi/the-room/src/main.cpp",
+  "output": "CMakeFiles/the_room.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/michal/projects/cgi/the-room/build",
+  "command": "/usr/bin/gcc  -I/home/michal/projects/cgi/the-room/include -g -o CMakeFiles/the_room.dir/src/glad.c.o -c /home/michal/projects/cgi/the-room/src/glad.c",
+  "file": "/home/michal/projects/cgi/the-room/src/glad.c",
+  "output": "CMakeFiles/the_room.dir/src/glad.c.o"
+}
+]

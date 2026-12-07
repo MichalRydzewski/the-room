@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/the_room.dir/src/main.cpp.o CMakeFiles/the_room.dir/src/glad.c.o -o the_room  /usr/lib/x86_64-linux-gnu/libglfw.so.3.3 -lOpenGL -ldl 
