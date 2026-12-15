@@ -5,13 +5,15 @@ add_executable(the_room)
 target_sources(the_room
   PRIVATE
     src/main.cpp
-    src/glad.c    
+    src/glad.c
+    src/helpers.cpp
   PUBLIC
     FILE_SET HEADERS
     BASE_DIRS include
     FILES 
       include/glad/glad.h
       include/KHR/khrplatform.h
+      include/helpers.h
 )
 
 find_package(OpenGL REQUIRED)
